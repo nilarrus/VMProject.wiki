@@ -19,5 +19,5 @@ Juga al joc a sobreviure contra els altres jugadors, es a dir tots el jugadors e
 ### Llenguatges
 * Html5, Javascript, Php, MySql, Jquery, Css, Laravel.
 
-===Frameworks===
+### Frameworks
 * Visual studio code (Win10).
