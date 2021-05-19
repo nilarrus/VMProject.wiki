@@ -1,4 +1,4 @@
-Welcome to the VMProject wiki!
+# Welcome to the VMProject wiki!
 
 email: ngarciadelshorts@gmail.com
 
